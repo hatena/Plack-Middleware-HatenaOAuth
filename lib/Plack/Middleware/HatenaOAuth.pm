@@ -181,7 +181,7 @@ flow to your Plack app.
 
 A consumer key and consumer secret registered on L<the setting page
 for developers|http://www.hatena.ne.jp/oauth/develop>.  Follow the
-instructions in L<the documentation on the devloper
+instructions in L<the documentation on the developer
 center|http://developer.hatena.ne.jp/en/documents/auth/apis/oauth/consumer>
 for registration.
 
